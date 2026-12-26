@@ -59,11 +59,45 @@ const pyqData: {
       { subject: "Computer Organisation and Architecture II-II", link: "https://drive.google.com/file/d/1WtgsjHKlS_nW0rC6iunRmDwZFw7eNuaJ/view?usp=drive_link", isNew: true },
       { subject: "Full Stack Web Development II-II", link: "https://drive.google.com/file/d/18FQ-NL3xbk1PNO0wANSBPZThDFQHx5AF/view?usp=drive_link", isNew: true },
     ],
+    "Third Year": [
+      {
+        subject: "Artificial Intelligence (AI)",
+        link: "https://drive.google.com/file/d/1qzH9ec1v5HsVkpfMRvclzZyGyGsTEvA4/view?usp=drive_link",
+        isNew: true,
+      },
+      {
+        subject: "Computer Networks (CN)",
+        link: "https://drive.google.com/file/d/1DXSI5_0STjDaQn-E1zPDocqToT030ZkY/view?usp=drive_link",
+        isNew: true,
+      },
+      {
+        subject: "Microcontrollers and Internet of Things (MC)",
+        link: "https://drive.google.com/file/d/1D_DKCP5vQGMxE5sxTGIjh1wxDc4ZVlOo/view?usp=drive_link",
+        isNew: true,
+      },
+      {
+        subject: "Machine Learning (ML)",
+        link: "https://drive.google.com/file/d/1r-mZ-_7lv47VBf-LOYgFpilngek_WbCU/view?usp=drive_link",
+        isNew: true,
+      },
+    ],
+  },
+  GR25: {
+    "Second Year": [
+      { subject: "Computer Oriented Statistical Methods (COSM)", link: "https://drive.google.com/file/d/1H5PyPiTssRXKvxhVGtxNAKQOYMwPApm3/view?usp=drive_link", isNew: true },
+      { subject: "Database Management Systems (DBMS)", link: "https://drive.google.com/file/d/1dtXFdf3FR1Its3XAYvwRIZlNqWxnEJfa/view?usp=drive_link", isNew: true },
+      { subject: "Digital Logic Design (DLD)", link: "https://drive.google.com/file/d/1TCMwDZRYzHKlxNBT72em1V1e7_GTONoi/view?usp=drive_link", isNew: true },
+      { subject: "Discrete Mathematics (DM)", link: "https://drive.google.com/file/d/1SVv33X-tXqeTfA-pduH1pfvF0VgwdGfu/view?usp=drive_link", isNew: true },
+      { subject: "Economics and Accounting for Engineers (EAE)", link: "https://drive.google.com/file/d/1RzOtlUfuCeGzxlkKKylPrpYKX6CyTlzO/view?usp=drive_link", isNew: true },
+      { subject: "Environmental Science (ES)", link: "https://drive.google.com/file/d/1T8fcAywkYrrE98mTtj1evbPs-UX8Llte/view?usp=drive_link", isNew: true },
+      { subject: "Java Programming", link: "https://drive.google.com/file/d/1El7C3ogALSw4JIdWtOFpT0e_SfAS9P_0/view?usp=drive_link", isNew: true },
+      { subject: "Software Engineering (SE)", link: "https://drive.google.com/file/d/1BODAlwdrXb1Mo1TDfe2UOfS-oIJOutla/view?usp=drive_link", isNew: true },
+    ],
   },
 };
 
 const PreviousPapers = () => {
-  const [activeRegulation, setActiveRegulation] = useState<"GR22" | "GR24">("GR22");
+  const [activeRegulation, setActiveRegulation] = useState<"GR22" | "GR24" | "GR25">("GR22");
 
   const yearWisePapers = pyqData[activeRegulation];
 
@@ -81,7 +115,7 @@ const PreviousPapers = () => {
 
         {/* Regulation Tabs */}
         <div className="flex space-x-4 mb-8">
-          {(["GR22", "GR24"] as const).map((reg) => (
+          {(["GR22", "GR24", "GR25"] as const).map((reg) => (
             <button
               key={reg}
               onClick={() => setActiveRegulation(reg)}
